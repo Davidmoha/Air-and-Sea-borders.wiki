@@ -17,4 +17,4 @@ Project carried out by David Motzafi-Haller, with the collaboration of Professor
 A second, later, stage of this project will make use of prosopographical tools to disaggregate aviation companies. It will seek information regarding aviation companies' employees, boardmembers, and stockholders, and use that material to facilitate a network model of actors involved in aviation in the region and complicate homogenizing national identifications of aviation companies as "british" or "egyptian" or "zionist" or "dutch" or "polish" or "italian".
 
 Here is the relationel model I will be using for this databse
-![Base de données - model relationnel-Page-1](https://github.com/user-attachments/assets/bcaa69f4-5870-4866-b3b1-e302bb17aa4c)
+![Base de données - model relationnel-Page-1](https://github.com/user-attachments/assets/0096fd34-d972-4ac4-a434-1b6817bbd02b)
