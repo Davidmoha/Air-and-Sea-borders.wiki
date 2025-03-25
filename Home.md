@@ -8,7 +8,12 @@ Part two focuses on maritimes traffic in Beirut, the pearl of the Levant, during
 Project carried out by David Motzafi-Haller and Carl Abi-Hanna of the University of Neuchatel, with the collaboration of the Geovisotry Lab.This is part of the “[Sea-Border and Air-Space Formation in the Interwar Middle East: A Trans-Imperial Perspective](https://data.snf.ch/grants/grant/219698)" project, supported by the Swiss National Science Foundation (SNF) under the Grant Agreement No. 219698.
 
 
-Here are the two the relationel models we will use for this database
+Here are the two the relationel models we will use for this database. 
+
+Part one:
 ![Base de données - model relationnel-Page-1](https://github.com/user-attachments/assets/0096fd34-d972-4ac4-a434-1b6817bbd02b)
+
+
+Part two:
 ![transportation network 89](https://github.com/user-attachments/assets/4519d2ee-6a00-4522-b029-6cf18f5dcd11)
 
