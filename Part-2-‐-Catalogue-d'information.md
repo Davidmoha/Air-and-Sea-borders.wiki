@@ -12,6 +12,5 @@ Cargo: The yearly reports also describe the agency's activity in transporting 
 
 Parcels (Colis): The reports include information on every ship that transported parcels. For each ship, they list the weight of colis transported and the destination address or city where the parcels were headed.
 
-That’s why I have something separate for the colis because I have the name of the boat while for passengers and cargo transportation I don’t have the name of the boat yearly activity of passenger from beirut to destination port 
-
+That’s why I have something separate for the colis because I have the name of the boat while for passengers and cargo transportation I don’t. 
 
