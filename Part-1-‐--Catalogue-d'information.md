@@ -1,11 +1,17 @@
 Classes:
+
 Transportation Infrastructure
+
+
 The key challenge here is to visualize the interconnected nature of transportation infrastructure. This category will trace, based on historically available information and older maps, all the railroads and roads in Palestine from 1920 to 1945. The challenge here is to draw lines rather than many longitude/latitude points that together make up the route of these land-based transportation infrastructures. 
 Mapping the airports and sea ports is easier. There are RAF and civil airports, fully-fledged airports like Lydda and several landing grounds, sometimes even unpaved. There are landing areas in lakes and seas. Juxtaposing seaports with air-ports, and both of them with roads and railroads, should form the basis of the GIS project. 
 
 Airports (Location ; years operational; facilities)
+
 Sea Ports (Location ; years operational; facilities)
+
 Railways (Routes; years operational; Notable Stops) 
+
 Roads (Routes; years operational; type)
 
 Movers
