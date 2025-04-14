@@ -1,16 +1,30 @@
-I have yearly reports from the Messageries Maritimes agency operating in the ports of Beirut, Jaffa, Alexandretta, and Haifa. These reports detail the agency’s maritime activity each year, including the transport of passengers, cargo for commercial or government use, and parcels (colis) from the ports they operate to various destination ports.
+I have yearly reports from the Messageries Maritimes agency operating in the ports of Beirut, Jaffa, Alexandretta, and Haifa. These reports detail the agency’s maritime activity each year, including the transport of passengers, cargo for commercial or government use, and parcels (colis). 
+ 
+The reports of the haifa jaffa are not that rich and cover a smaller period. Haifa (1937 till 1939), jaffa (1920 and 1935), Alexandrette's reports are rich and cover a large period  (1920- 1940)
 
-Maritime Voyages: Each report records the yearly activity of the agency, focusing on maritime voyages from Beirut Jaffa Alexandretta Haifa to several destination ports.
+the following presentation will focus only on beirut activity.
+passengers movements in beirut through the merssagerie maritimes ships from 1922 till 1945
+Passengers: The reports provide the total number of passengers transported on each class passagere from Beirut to each destination port. 
 
-Passengers: The reports provide the total number of passengers transported from Beirut to each destination port. 
-Fictional example, in the year 1920, the Messageries Maritimes transported 500 passengers from Beirut to Marseille. This transport generated a total income of 1,000 Syrian piastres. The 500 passengers were divided into four passenger classes, with recorded income for each class. Additionally, the reports indicate the type of passengers, whether they were traveling for tourism, pilgrimage, or emigration.
+Example : activity of the agency in Beirut 1922 
+![image](https://github.com/user-attachments/assets/0b02261a-5d70-448a-83b3-86eea03b092c)
 
 
 Cargo: The yearly reports also describe the agency's activity in transporting cargo, which is divided into two main categories: commercial cargo and government or military cargo.
-•	Commercial cargo includes types of merchandise such as silk, cotton, and other goods. The reports detail the weight of goods transported and their total monetary value for each year. 
+•	Commercial cargo includes types of merchandise such as silk, cotton, and other goods. The reports detail the weight of goods transported and sometimes their total monetary value for each year from 1930 till 1940 
+
+[bey_1933_trafic-10.pdf](https://github.com/user-attachments/files/19734010/bey_1933_trafic-10.pdf)
+
+
+
+ 
 •	Government or military cargo is also documented with its total weight and monetary value per year.
 
-Parcels (Colis): The reports include information on every ship that transported parcels. For each ship, they list the weight of colis transported and the destination address or city where the parcels were headed.
 
-That’s why I have something separate for the colis because I have the name of the boat while for passengers and cargo transportation I don’t. 
+
+Parcels (Colis): The reports include information on every ship that transported parcels. For each ship, they list the weight of colis transported and sometimes the destination address or city where the parcels were headed. (years1922-1923-1924-1925-1926-1927-1936-1937-1938). in my conceptuel model i have designed a seprate model to track the activity of parcels since the information is presented differently.
+
+example 1922:
+![image](https://github.com/user-attachments/assets/6abac747-8a82-40de-8c2e-0b8e8adf6739)
+
 
