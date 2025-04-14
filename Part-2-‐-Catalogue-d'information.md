@@ -3,8 +3,10 @@ I have yearly reports from the Messageries Maritimes agency operating in the por
 The reports of the haifa jaffa are not that rich and cover a smaller period. Haifa (1937 till 1939), jaffa (1920 and 1935), Alexandrette's reports are rich and cover a large period  (1920- 1940)
 
 the following presentation will focus only on beirut activity.
-passengers movements in beirut through the merssagerie maritimes ships from 1922 till 1945
-Passengers: The reports provide the total number of passengers transported on each class passagere from Beirut to each destination port. 
+
+Passengers movements in beirut through the merssagerie maritimes ships from 1922 till 1945
+
+The reports provide the total number of passengers transported on each class passagere from Beirut to each destination port. 
 
 Example : activity of the agency in Beirut 1922 
 ![image](https://github.com/user-attachments/assets/0b02261a-5d70-448a-83b3-86eea03b092c)
