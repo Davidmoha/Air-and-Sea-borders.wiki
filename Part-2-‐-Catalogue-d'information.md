@@ -14,7 +14,7 @@ Example : activity of the agency in Beirut 1922
 ![image](https://github.com/user-attachments/assets/0b02261a-5d70-448a-83b3-86eea03b092c)
 
 
-Cargo: The yearly reports also describe the agency's activity in transporting cargo: Importation, exportation and transbordement. 
+Cargo: The yearly reports also describe the agency's activity in transporting cargo: Importation, exportation and transshipment. 
 The cargo is also divided into two main categories: commercial cargo and government or military cargo.
 •	Commercial cargo includes types of merchandise such as silk, cotton, and other goods. The reports detail the weight of goods transported and sometimes their total monetary value for each year from 1930 till 1940 
 
@@ -31,4 +31,16 @@ Parcels (Colis): The reports include information on every ship that transporte
 example 1922:
 ![image](https://github.com/user-attachments/assets/6abac747-8a82-40de-8c2e-0b8e8adf6739)
 
+Alexandretta Port: 
+It seems to me that alexandretta port is a more merchandise oriented port than beirut port .
+
+According to the report I have inforamtion on Trafic Passangers for the years 1921-1922-1925-1927 (not much information though) 
+
+exampple: year 1925
+![image](https://github.com/user-attachments/assets/1d458e43-8023-40a2-8317-c595ee30eb36)
+
+Cargo: The agency reports from Alexandretta for the years 1928 to 1939 provide information on the types of merchandise, including their weight, that were exported, imported, and transshipped.
+
+example on imporation for the year 1929 
+![image](https://github.com/user-attachments/assets/81af305c-a7aa-4c90-a2fc-0517056299a7)
 
