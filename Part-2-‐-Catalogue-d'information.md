@@ -14,10 +14,11 @@ Example : activity of the agency in Beirut 1922
 ![image](https://github.com/user-attachments/assets/0b02261a-5d70-448a-83b3-86eea03b092c)
 
 
-Cargo: The yearly reports also describe the agency's activity in transporting cargo, which is divided into two main categories: commercial cargo and government or military cargo.
+Cargo: The yearly reports also describe the agency's activity in transporting cargo: Importation, exportation and transbordement. 
+The cargo is also divided into two main categories: commercial cargo and government or military cargo.
 •	Commercial cargo includes types of merchandise such as silk, cotton, and other goods. The reports detail the weight of goods transported and sometimes their total monetary value for each year from 1930 till 1940 
 
-example year  1933: 
+example Importation year 1933: 
 ![image](https://github.com/user-attachments/assets/5714d434-2ba1-4f82-a7b2-c59a25376e3c)
 
  
